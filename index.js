@@ -15,7 +15,7 @@ app.use(cors())
 
 const PORT = process.env.PORT 
 
-console.log("hello")
+
 
 //test api(optional)
 app.get("/test",(req,res)=>{
